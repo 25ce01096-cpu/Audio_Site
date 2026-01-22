@@ -1,0 +1,64 @@
+:root { --bg: #ffffff; 
+    --text: #1a1a1a; 
+    --accent: #6366f1; 
+}
+.dark-mode { --bg: #0f172a; 
+    --text: #f8fafc;
+ }
+
+body { background: var(--bg); 
+       color: var(--text); 
+       font-family: sans-serif; 
+       transition: 0.3s; 
+       margin: 0; 
+    }
+nav { display: flex; 
+    justify-content: space-between; 
+    padding: 20px 10%; 
+    align-items: center; 
+}
+
+.hero { display: flex; 
+    align-items: center; 
+    justify-content: space-around; 
+    padding: 50px 10%; 
+    gap: 40px; 
+}
+.content { 
+    max-width: 500px; 
+}
+
+h1 { font-size: 4rem; 
+    margin-bottom: 10px; 
+}
+
+.buy-btn { 
+    background: var(--accent); 
+    color: white; 
+    border: none; 
+    padding: 15px 30px; 
+    border-radius: 30px; 
+    font-weight: bold; 
+    cursor: pointer; 
+}
+.buy-btn:hover{
+    background-color: red;
+    color: black;
+}
+
+#main-img {
+       width: 400px; 
+       border-radius: 20px; 
+       box-shadow: 0 20px 40px rgba(0,0,0,0.2); 
+    }
+.thumbs { 
+      display: flex; 
+      gap: 10px; 
+      margin-top: 15px; 
+    }
+.thumbs img {
+       width: 60px; 
+       height: 60px; 
+       cursor: pointer; 
+       border-radius: 8px; 
+       object-fit: cover; }
